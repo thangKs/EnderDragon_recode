@@ -1,0 +1,175 @@
+main:
+  Page: 1000
+  Slots:
+    - TTTTTTTTT
+    - TDDDDDDDT
+    - TDDDDDDDT
+    - TDDDDDDDT
+    - TDDDDDDDT
+    - TPTTXTTNT
+  Items:
+    T:
+      type: TIP
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§r'
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+    D:
+      type: DRAGON_SLOT
+    P:
+      type: PAGE_PREV
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 5
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang trước'
+      data_disable:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 15
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang trước'
+    X:
+      type: TIP
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENDER_STONE
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§eTất cả Vật phẩm Rơi'
+          lore:
+            - '§7Nhấp để xem tất cả vật phẩm rơi ra'
+    N:
+      type: PAGE_NEXT
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 5
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang sau'
+      data_disable:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 15
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang sau'
+default_gui:
+  Page: 1000
+  Slots:
+    - TTTTTTTTT
+    - TIIIIIIIT
+    - TIIIIIIIT
+    - TIIIIIIIT
+    - TIIIIIIIT
+    - TPTTJTENT
+  Items:
+    T:
+      type: TIP
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§r'
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+    I:
+      type: ITEM_SLOT
+    J:
+      type: PAGE_JUMP
+      gui: main
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          display-name: '§rQuay lại'
+    P:
+      type: PAGE_PREV
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 5
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang trước'
+      data_disable:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 15
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang trước'
+    E:
+      type: EMPTY
+    N:
+      type: PAGE_NEXT
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 5
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang sau'
+      data_disable:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 15
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§rTrang sau'
+reward_gui:
+  Page: 1
+  Slots:
+    - TTTTTTTTT
+    - TRRRRRRRT
+    - TTTTTTTTT
+  Items:
+    T:
+      type: TIP
+      data:
+        ==: org.bukkit.inventory.ItemStack
+        type: STAINED_GLASS_PANE
+        damage: 15
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '§r'
+    R:
+      type: REWARD_SLOT

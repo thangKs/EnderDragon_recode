@@ -1,0 +1,74 @@
+version: 2.2.0
+plugin:
+  prefix: '§7[§eEnderDragon§7]§r '
+  wrong_file_version: 'Tệp {file_name} đã lỗi thời, vui lòng cập nhật.'
+  read_file: 'Đang đọc tệp '
+  item_read_error: 'Lỗi đọc vật phẩm! Khóa: '
+  checking_update: 'Đang kiểm tra bản cập nhật...'
+  check_update_fail: 'Kiểm tra cập nhật thất bại. Vui lòng kiểm tra mạng.'
+  out_of_date: 'Phiên bản của bạn: v{0}\nPhiên bản mới: v{1}\nLink tải: https://www.spigotmc.org/resources/enderdragon.101583'
+  up_to_date: 'Bạn đang dùng phiên bản mới nhất (v{1})...'
+  disable: 'Đang tắt plugin...'
+  file_save_error: 'Lỗi lưu tệp {file_name}!'
+command:
+  no_permission: "§4Xin lỗi, bạn không có quyền thực hiện lệnh này."
+  reload_config: '§aTải lại cấu hình thành công.'
+  only_player: '§cChỉ người chơi mới có thể dùng lệnh này.'
+  drop_item:
+    add:
+      empty: '§cKhông có vật phẩm nào để thêm, vui lòng cầm trên tay.'
+      invalid_chance: '§cTỉ lệ rơi này không hợp lệ: §e'
+      succeed: '§aThêm vật phẩm rơi thành công với §c{chance}%§a tỉ lệ rơi.'
+    clear: '§aCấu hình vật phẩm rơi đã được làm sạch.'
+    remove:
+      invalid_num: "§cKhông thể chuyển đổi đầu vào thành số: §e"
+      fail: '§cXóa vật phẩm thất bại...'
+      succeed: '§aXóa vật phẩm thành công!'
+  respawn_cd:
+    disable: '§c"respawn_cd.enable" trong config.yml đã bị tắt!'
+    remove: '§aXóa thành công đếm ngược hồi sinh tại {world}.'
+    removeAll: '§aĐếm ngược hồi sinh ở tất cả thế giới đã bị xóa!'
+    retry: '§cTác vụ hồi sinh trùng lặp, sẽ thử lại ở chu kỳ sau...'
+    set: '§aRồng sẽ hồi sinh sau §c{second}§a giây kể từ khi rồng chết lần tới.'
+    start:
+      already_started: '§cThời gian đếm ngược đã bắt đầu từ trước!'
+      none: '§cKhông có đếm ngược hồi sinh trong thế giới này!'
+      succeed: '§aBắt đầu đếm ngược hồi sinh!'
+gui:
+  default_title: '§8§l§k||§6§lVật Phẩm Đặc Biệt§8§l§k||'
+  not_found: "§cKhông tìm thấy gui này."
+  item_lore: '§6(tỉ lệ: {drop_chance}%)§r'
+  item_cmd_lore: '§6Shift+Chuột Phải§f để xóa§r'
+dragon:
+  damage_display: 'Sát thương lên rồng : §e%damage%.§r(§a%remain_health%§r/§c%max_health%§r)'
+  player_inv_full: '§cTúi đồ của bạn đã đầy, vật phẩm có thể rớt dưới chân.'
+  no_killer: '???'
+  auto_respawn: 'Con rồng tiếp theo sẽ sớm hồi sinh...'
+  not_found: "§cKhông tìm thấy con rồng này."
+  damage_statistics:
+    text: '§7[§dBáo Cáo Tiêu Diệt Rồng§7]'
+    hover:
+      prefix:
+        - '§5§m---------------§r[§eBáo Cáo§r]§5§m---------------§r'
+        - '┤§7  Tên: %dragon_display_name%§r'
+        - '┤§7  Tổng sát thương: %damage_sum%§r'
+        - '┤§7  Người tham gia: §r'
+      mt: '└───§7 %rank%. %player%: §a%damage%§8(%percent%)§r'
+      exceeds_limit: '└──§7 và %exceeds_number% người khác...'
+      suffix:
+        - '§5§m--------------------------------------'
+world:
+  env_fix_enable: 'Môi trường thế giới đã được sửa.'
+expansion:
+  groovy_disable: '§cĐộng cơ script Groovy đã bị tắt!'
+CommandTips1: '§e/ed reload §a- tải lại cấu hình'
+CommandTips2: '§e/ed respawn §a- hồi sinh rồng'
+CommandTips3: '§e/ed drop gui §a- xem vật phẩm rơi'
+CommandTips4: '§e/ed drop add <name> <chance> §a- thêm vật phẩm rơi'
+reward:
+  top_header: '§e§m------§r §d§lBẢNG SÁT THƯƠNG TOP 10 §e§m------'
+  top_format: '§eTop {rank}: §b{player} §f- §c{damage} DMG'
+  top_footer: '§e§m--------------------------------------'
+  menu_title: '§8Phần Thưởng Top {rank}'
+  receive_success: '§aBạn đã nhận thành công phần thưởng Top {rank}!'
+  already_claimed: '§cBạn đã nhận phần thưởng này rồi!'

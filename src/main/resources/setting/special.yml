@@ -1,0 +1,41 @@
+version: 2.5.4
+unique_name: 'special001'
+display_name: '§cRồng Ender Đặc Biệt'
+priority: 1
+spawn_chance: 10
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  type: DIAMOND
+  amount: 1
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '§rRồng Đặc Biệt'
+drop_gui: default_gui
+max_health: 500.0
+damage: 30.0
+armor: 20.0
+toughness: 15.0
+exp: 30000
+reward:
+  type: rank
+  drop:
+    glow: green
+  pack:
+    max_num: 1
+  rank:
+    max_num: 1
+special_loot:
+  loot1:
+    enable: false
+    type: command
+    target: "%attacker%"
+    data:
+      - 'give %player% stone 1'
+      - 'ed action %player% tell: §aĐây là phần thưởng tham gia đánh rồng.'
+  loot2:
+    enable: false
+    type: command
+    target: "%attacker_top_1%"
+    data:
+      - 'ed action %player% tell: §eBạn là người gây sát thương cao nhất!'

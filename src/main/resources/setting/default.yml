@@ -1,0 +1,41 @@
+version: 2.5.4
+unique_name: 'default'
+display_name: '§dRồng Ender Mặc Định'
+priority: -32768
+spawn_chance: 100
+icon:
+  ==: org.bukkit.inventory.ItemStack
+  type: APPLE
+  amount: 1
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '§rRồng Mặc Định'
+drop_gui: default_gui
+max_health: 200.0
+damage: 15.0
+armor: 10.0
+toughness: 10.0
+exp: 12000
+reward:
+  type: killer
+  drop:
+    glow: green
+  pack:
+    max_num: 1
+  rank:
+    max_num: 1
+special_loot:
+  loot1:
+    enable: false
+    type: command
+    target: "%attacker%"
+    data:
+      - 'give %player% stone 1'
+      - 'ed action %player% tell: §aĐây là phần thưởng tham gia đánh rồng.'
+  loot2:
+    enable: false
+    type: command
+    target: "%attacker_top_1%"
+    data:
+      - 'ed action %player% tell: §eBạn là người gây sát thương cao nhất!'
